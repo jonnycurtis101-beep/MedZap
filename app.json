@@ -3,6 +3,7 @@
     "name": "MedZap",
     "slug": "my-app",
     "version": "1.0.0",
+    "description": "MedZap – medical revision and portfolio app",
     "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -26,10 +27,14 @@
       },
       "edgeToEdgeEnabled": true
     },
-    "updates": { "enabled": false },
+    "updates": {
+      "enabled": false
+    },
     "assetBundlePatterns": ["**/*"],
     "extra": {
-      "eas": { "projectId": "ae40cd50-0590-474e-8136-d370b91bdf6b" }
+      "eas": {
+        "projectId": "ae40cd50-0590-474e-8136-d370b91bdf6b"
+      }
     }
   }
 }
