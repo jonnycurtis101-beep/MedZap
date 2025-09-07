@@ -1,0 +1,12 @@
+import React from 'react';
+import EmptyState from '../../components/ui/EmptyState';
+
+export default function SettingsScreen() {
+  return (
+    <EmptyState
+      title="Settings"
+      description="Theme, font size, notifications."
+    />
+  );
+}
+

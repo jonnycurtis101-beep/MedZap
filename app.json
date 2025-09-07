@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MedZap",
+    "slug": "my-app",
+    "version": "1.0.0",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.jonnycurtis.medzap",
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIViewControllerBasedStatusBarAppearance": true,
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.jonnycurtis.medzap",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "updates": { "enabled": false },
+    "assetBundlePatterns": ["**/*"],
+    "extra": {
+      "eas": { "projectId": "ae40cd50-0590-474e-8136-d370b91bdf6b" }
+    }
+  }
+}

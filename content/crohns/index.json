@@ -1,0 +1,67 @@
+{
+  "slug": "crohns",
+  "title": "Crohn’s disease",
+  "summary": {
+    "body": "Chronic relapsing–remitting inflammatory bowel disease characterised by transmural, granulomatous inflammation. Lesions are discontinuous (“skip lesions”), and can affect any part of the GI tract, most often terminal ileum and proximal colon. Complications include strictures, fistulas, malabsorption, and extra-intestinal manifestations.",
+    "bullets": []
+  },
+  "epidemiology": {
+    "body": "",
+    "bullets": [
+      "Incidence highest in Europe and North America (5–20 per 100,000 annually).",
+      "Peak onset 15–30 years; smaller peak later in life.",
+      "Slight female predominance.",
+      "Risk increased with family history of IBD.",
+      "Smoking is a strong risk factor for disease onset and relapse."
+    ]
+  },
+  "pathophysiology": {
+    "body": "",
+    "bullets": [
+      "Inappropriate immune response to gut microbiota in genetically susceptible hosts.",
+      "Transmural inflammation with Th1/Th17 predominance.",
+      "Associated genes: NOD2, ATG16L1.",
+      "Leads to granuloma formation, fibrosis, stricturing, and fistulae."
+    ]
+  },
+  "historyExam": {
+    "body": "",
+    "bullets": [
+      "Chronic diarrhoea (may be bloody or non-bloody).",
+      "Abdominal pain (often right lower quadrant).",
+      "Weight loss, fatigue, anorexia.",
+      "Perianal disease: fissures, fistulas, abscesses, skin tags.",
+      "Extra-intestinal features: arthritis, erythema nodosum, uveitis, PSC (less common than UC).",
+      "Exam: abdominal tenderness, masses (phlegmon), perianal findings."
+    ]
+  },
+  "investigations": {
+    "body": "",
+    "bullets": [
+      "Bloods: FBC (anaemia), CRP/ESR, U&E, LFTs, vitamin B12/folate.",
+      "Faecal calprotectin to assess intestinal inflammation.",
+      "Endoscopy: ileocolonoscopy with biopsy (skip lesions, cobblestoning, deep ulcers, granulomas).",
+      "Imaging: MR enterography or CT enterography for small bowel disease and complications.",
+      "Capsule endoscopy for suspected small bowel involvement (avoid if strictures likely)."
+    ]
+  },
+  "management": {
+    "body": "",
+    "bullets": [
+      "Induction of remission: oral or IV corticosteroids (prednisolone, budesonide for ileocaecal disease).",
+      "Maintenance: immunomodulators (azathioprine, mercaptopurine, methotrexate) or biologics (anti-TNF, vedolizumab, ustekinumab).",
+      "Surgery: for strictures, fistulas, abscesses, refractory disease (not curative; recurrence common).",
+      "Supportive: nutritional optimisation, smoking cessation, vaccination, osteoporosis prophylaxis, psychological support."
+    ]
+  },
+  "prognosis": {
+    "body": "",
+    "bullets": [
+      "Lifelong, relapsing course with variable severity.",
+      "Many patients require surgery within 10–15 years of diagnosis.",
+      "Risk of colorectal cancer increased with long-standing colonic involvement.",
+      "Prognosis improved with modern biologic therapy but morbidity remains high."
+    ]
+  },
+  "media": []
+}
