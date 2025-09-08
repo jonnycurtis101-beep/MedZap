@@ -2,6 +2,7 @@
   "expo": {
     "name": "MedZap",
     "slug": "my-app",
+    "scheme": "medzap",
     "version": "1.0.0",
     "description": "MedZap – medical revision and portfolio app",
     "icon": "./assets/icon.png",
@@ -12,7 +13,6 @@
     },
     "ios": {
       "bundleIdentifier": "com.jonnycurtis.medzap",
-      "buildNumber": "1",
       "supportsTablet": true,
       "infoPlist": {
         "UIViewControllerBasedStatusBarAppearance": true,
@@ -27,9 +27,8 @@
       },
       "edgeToEdgeEnabled": true
     },
-    "updates": {
-      "enabled": false
-    },
+    "platforms": ["ios", "android", "web"],
+    "updates": { "enabled": false },
     "assetBundlePatterns": ["**/*"],
     "extra": {
       "eas": {

@@ -1,20 +1,41 @@
 {
   "cli": {
-    "version": ">= 3.0.0"
+    "version": ">= 3.0.0",
+    "appVersionSource": "remote"
   },
   "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": { "resourceClass": "m-medium" },
+      "android": {}
+    },
     "preview": {
-      "ios": {
-        "distribution": "internal"
-      }
+      "distribution": "internal",
+      "autoIncrement": true,
+      "ios": { "resourceClass": "m-medium" },
+      "android": {}
     },
     "production": {
-      "ios": {
-        "distribution": "internal"
-      }
+      "distribution": "store",
+      "autoIncrement": true,
+      "ios": { "resourceClass": "m-medium" },
+      "android": {}
+    },
+    "testflight": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "ios": { "resourceClass": "m-medium" },
+      "android": {}
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "ios": {},
+      "android": { "track": "internal" }
+    },
+    "testflight": {
+      "ios": {}
+    }
   }
 }
